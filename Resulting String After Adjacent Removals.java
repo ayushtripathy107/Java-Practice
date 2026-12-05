@@ -12,3 +12,10 @@ class Solution {
                     stack.deleteCharAt(stack.length() - 1);
                     continue;
                 }
+            }
+            stack.append(c);
+        }
+
+        return stack.toString();
+    }
+}
